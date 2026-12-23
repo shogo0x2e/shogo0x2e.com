@@ -1321,6 +1321,62 @@ html[lang="ja"] .blog-prose {
 }
 .blog-prose ul, .blog-prose ol { line-height: inherit; }
 
+/* Blog like button: floating pill, bottom-right on article pages only */
+.blog-like {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 40;
+}
+.blog-like-button {
+  position: relative;
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: color-mix(in srgb, white, transparent 18%);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 650;
+  cursor: pointer;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.10), 0 1px 3px rgba(15, 23, 42, 0.06);
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease, transform 120ms ease;
+}
+.blog-like-button:hover { border-color: var(--ocean-700); background: color-mix(in srgb, #eef7fc, white 25%); color: var(--ocean-700); }
+.blog-like-button:active { transform: scale(0.97); border-color: var(--ocean-700); color: var(--ocean-700); }
+.blog-like-icon { flex: 0 0 auto; }
+.blog-like-count { font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 0.85rem; }
+.blog-like-pop {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 6px);
+  transform: translateX(-50%);
+  color: var(--ocean-700);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+}
+.blog-like-pop.is-visible { animation: blog-like-pop 600ms ease-out forwards; }
+@keyframes blog-like-pop {
+  0% { opacity: 0; transform: translate(-50%, 4px); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -14px); }
+}
+.blog-footer-nav { margin-top: 24px; padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+.article-page:has(> .blog-like) ~ .site-footer { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+@media (prefers-reduced-motion: reduce) {
+  .blog-like-pop.is-visible { animation: none; }
+  .blog-like-button { transition: none; }
+}
+
 @media (max-width: 1120px) {
   .hero {
     min-height: auto;
@@ -1488,6 +1544,8 @@ html[lang="ja"] .blog-prose {
   .site-footer nav {
     justify-content: start;
   }
+
+  .blog-footer-nav { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
 
   .filter-row {
     align-items: start;

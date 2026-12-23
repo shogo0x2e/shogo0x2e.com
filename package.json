@@ -15,6 +15,7 @@
     "preview": "astro preview",
     "lighthouse": "npm run build && lhci autorun",
     "lighthouse:summary": "node scripts/lighthouse-summary.mjs",
+    "test:likes": "node --test tests/blog-likes.test.ts",
     "test:locale": "npm run build && node scripts/check-locale-redirect.mjs"
   },
   "dependencies": {

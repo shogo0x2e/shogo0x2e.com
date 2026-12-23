@@ -95,6 +95,36 @@ Cloudflare Pages is connected directly to this GitHub repository. A push to
 - Production branch: `production`
 - Environment variable: `PUBLIC_GA_MEASUREMENT_ID`
 
+## Blog likes (Cloudflare Pages Functions + D1)
+
+Blog detail pages show a like button (`/api/likes/<slug>`) backed by a D1
+database bound as **`LIKES_DB`**. The count is shared by slug across EN/JA.
+The site stays static (`output: "static"`); `functions/` is deployed by
+Cloudflare Pages alongside `dist/`. Without a binding the endpoint returns
+`{ configured: false }` and the button falls back to a local-only preview
+counter, so preview deployments work before D1 is set up.
+
+To enable persistence:
+
+1. Create the D1 database and apply the schema (once):
+
+   ```bash
+   wrangler d1 create shogo0x2e-blog-likes
+   wrangler d1 execute shogo0x2e-blog-likes --file migrations/0001_create_blog_likes.sql --remote
+   ```
+
+   Do not commit a `wrangler.jsonc`/`wrangler.toml` with a placeholder
+   `database_id` — Pages Git builds fail on an invalid one.
+
+2. Bind it in Cloudflare Pages: project → Settings → Bindings →
+   Add binding → D1 database, variable name **`LIKES_DB`**, database
+   `shogo0x2e-blog-likes`. (Or provision the binding with the Wrangler CLI
+   when creating the database.)
+
+3. Redeploy. Verify with `curl https://shogo0x2e.com/api/likes/<slug>`.
+
+Run the handler tests locally with `npm run test:likes`.
+
 Before development and production builds, `scripts/generate-build-metadata.mjs`
 generates the footer's `Last updated` value. Cloudflare Pages builds use the
 commit identified by `CF_PAGES_COMMIT_SHA`; local builds use the current Git
