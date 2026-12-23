@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import BlogLikeButton from "../../components/BlogLikeButton.astro";
 export async function getStaticPaths() {
   const posts = await getCollection("blog", ({ data }) => !data.draft && data.locale === "en");
   return posts.map((post) => ({ params: { slug: post.data.slug }, props: { post } }));
@@ -19,5 +20,7 @@ const ogImage = post.data.ogImage ?? post.data.heroImage ?? `/og/blog/en/${post.
       {post.data.tags.length > 0 && (<p class="blog-tags">{post.data.tags.map((tag) => (<a href={`/blog/tags/${encodeURIComponent(tag)}/`}>{tag}</a>))}</p>)}
     </header>
     <article class="prose blog-prose"><Content /></article>
+    <BlogLikeButton slug={post.data.slug} locale="en" />
+    <p class="blog-footer-nav"><a class="back-link" href="/blog/">← Blog</a></p>
   </main>
 </BaseLayout>

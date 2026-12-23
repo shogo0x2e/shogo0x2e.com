@@ -1,0 +1,168 @@
+---
+interface Props {
+  slug: string;
+  locale: "en" | "ja";
+}
+
+const { slug, locale } = Astro.props;
+const isJa = locale === "ja";
+const label = isJa ? "いいね" : "Like";
+const ariaLabel = isJa
+  ? `この記事にいいねする（複数回押せます）`
+  : `Like this post (you can click multiple times)`;
+---
+
+<div class="blog-like" data-blog-like data-slug={slug}>
+  <button
+    type="button"
+    class="blog-like-button"
+    data-blog-like-button
+    aria-label={ariaLabel}
+    aria-describedby={`blog-like-hint-${slug}`}
+  >
+    <svg class="blog-like-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.6 3.5 7 5.4 5 8 5c1.6 0 3 .8 4 2.1C12.9 5.8 14.4 5 16 5c2.6 0 4.5 2 4.5 4.6 0 3.6-3.5 6.9-8.5 10.9Z" />
+    </svg>
+    <span>{label}</span>
+    <span class="blog-like-count" data-blog-like-count aria-live="polite" aria-atomic="true">0</span>
+    <span class="blog-like-pop" data-blog-like-pop aria-hidden="true">+1</span>
+  </button>
+  <p class="blog-like-hint" id={`blog-like-hint-${slug}`}>
+    {isJa ? "何度でも押せます" : "Click as many times as you like"}
+  </p>
+</div>
+
+<script>
+  const DEBOUNCE_MS = 500;
+  const MAX_BATCH = 10;
+
+  function initBlogLike(root: HTMLElement) {
+    const slug = root.getAttribute("data-slug");
+    const button = root.querySelector<HTMLElement>("[data-blog-like-button]");
+    const countEl = root.querySelector<HTMLElement>("[data-blog-like-count]");
+    const popEl = root.querySelector<HTMLElement>("[data-blog-like-pop]");
+    if (!slug || !button || !countEl) return;
+    if ((root as HTMLElement).dataset.initialized) return;
+    (root as HTMLElement).dataset.initialized = "true";
+
+    const target = slug;
+    const storageKey = `blog-like-local:${target}`;
+    let base = 0; // last server (or local-only) total
+    let pending = 0; // optimistic clicks not yet acknowledged
+    let localOnly = false;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const render = () => {
+      countEl.textContent = String(base + pending);
+    };
+
+    const saveLocal = () => {
+      try {
+        sessionStorage.setItem(storageKey, String(base));
+      } catch {
+        /* sessionStorage unavailable: keep the in-memory preview count */
+      }
+    };
+
+    async function flush(keepalive = false): Promise<void> {
+      if (timer !== undefined) {
+        clearTimeout(timer);
+        timer = undefined;
+      }
+      const delta = pending;
+      if (delta === 0) return;
+      pending = 0;
+      if (localOnly) {
+        base += delta;
+        saveLocal();
+        render();
+        return;
+      }
+      try {
+        const res = await fetch(`/api/likes/${encodeURIComponent(target)}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ delta }),
+          keepalive,
+        });
+        if (!res.ok) throw new Error(`likes POST ${res.status}`);
+        const data = (await res.json()) as { count?: number };
+        if (typeof data.count === "number") {
+          base = data.count;
+        }
+        render();
+      } catch {
+        // Server unreachable (e.g. plain `astro dev`): fall back to a
+        // local-only preview counter instead of losing the clicks.
+        if (!keepalive) {
+          localOnly = true;
+          base += delta;
+          saveLocal();
+        } else {
+          pending += delta;
+        }
+        render();
+      }
+    }
+
+    const scheduleFlush = (delay = DEBOUNCE_MS) => {
+      if (timer !== undefined) clearTimeout(timer);
+      timer = setTimeout(() => void flush(), delay);
+    };
+
+    button.addEventListener("click", () => {
+      pending += 1;
+      render();
+      if (popEl && !reduceMotion) {
+        popEl.classList.remove("is-visible");
+        // Restart the animation for rapid successive clicks.
+        void popEl.offsetWidth;
+        popEl.classList.add("is-visible");
+      }
+      if (pending >= MAX_BATCH) {
+        void flush();
+      } else {
+        scheduleFlush();
+      }
+    });
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "hidden") void flush(true);
+    });
+    window.addEventListener("pagehide", () => void flush(true));
+
+    // Initial total.
+    fetch(`/api/likes/${encodeURIComponent(slug)}`)
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`likes GET ${res.status}`);
+        const data = (await res.json()) as { count?: number; configured?: boolean };
+        if (data.configured === false) {
+          localOnly = true;
+          try {
+            base = Number.parseInt(sessionStorage.getItem(storageKey) ?? "0", 10) || 0;
+          } catch {
+            base = 0;
+          }
+        } else if (typeof data.count === "number") {
+          base = data.count;
+        }
+        render();
+      })
+      .catch(() => {
+        // 404 (no Pages Function under `astro dev`) or network failure:
+        // stay interactive with a local-only preview counter.
+        localOnly = true;
+        try {
+          base = Number.parseInt(sessionStorage.getItem(storageKey) ?? "0", 10) || 0;
+        } catch {
+          base = 0;
+        }
+        render();
+      });
+
+    render();
+  }
+
+  document.querySelectorAll<HTMLElement>("[data-blog-like]").forEach(initBlogLike);
+</script>
