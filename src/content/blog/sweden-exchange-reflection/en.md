@@ -1,102 +1,102 @@
 ---
 slug: sweden-exchange-reflection
 locale: en
-title: "Looking Back on My Exchange in Sweden (Digest)"
-description: "I tried writing this up, but it wouldn't fit on a single page — so I'll write the full version separately."
+title: Looking Back on My Exchange in Sweden (Digest)
+description: I started writing and realized it wouldn't fit on one page, so I'll save the full deep dive for separate posts.
 publishedAt: 2026-12-23
 tags: [Sweden, Study Abroad]
 draft: false
 ---
 
-## Why I'm writing this
+## Why I'm Writing This
 
-I was asked to give a presentation about my exchange experience at my university in the new year, so I figured I'd take the opportunity to look back on it properly. I've got a huge pile of photos, mostly unorganized, so I'll keep updating this until the presentation.
+I'm giving a talk on campus about my exchange experience early next year, so I figured this was a good excuse to look back on it. I still have a mountain of unsorted photos, so I plan to keep updating this post as I prepare for the presentation.
 
-## Before leaving, I was incredibly nervous...
+## Pre-Departure Nerves
 
-About six months before leaving, I was consulting with my supervising professor about where to go. Once my destination was decided, I got swamped with arranging accommodation and getting my visa (well, technically my Residence Permit) sorted. I had my bank balance certificate issued in English, went to the Swedish Embassy in Akasaka to pick up the documents they'd issued, and exchanged emails with KTH. It was my first time emailing in English, so I was honestly moved that I could actually communicate with the coordinator in my own English.
+About six months before leaving, I started talking with my advisor about where to study abroad. Once my host university was decided, it was a whirlwind of securing housing and applying for a visa (technically a Residence Permit). I had to get an English bank balance certificate issued, head over to the Embassy of Sweden in Akasaka to pick up my approved documents, and exchange emails with KTH. It was my first time emailing back and forth in English, so actually making myself understood by the coordinator in my own words felt genuinely moving.
 
-After that, all I had to do was get there. But — I really won't be able to go home to Japan for six months... Will I be okay living there...? Will I be able to handle it...? With all those worries in mind, I was juggling the internship I was doing at the time while preparing for the exchange. I remember being pretty nervous right up until we landed in Stockholm, both at Haneda Airport and on the plane.
+Then all that was left was actually getting on the plane. *Wait—I won't be back in Japan for half a year. Am I going to be okay living there? Will I actually manage?* Carrying all those anxieties, I balanced my internship at the time while getting ready to leave. I still remember feeling pretty nervous all the way from Haneda Airport through the flight until we finally landed in Stockholm.
 
-And then, somehow, we arrived at Arlanda Airport.
+And just like that, I arrived at Arlanda Airport.
 
 > "Välkommen till Stockholm" \
 > "Welcome to Stockholm!"
 
-I made it — Sweden!
+I'm finally here—Sweden!
 
 ![The "Välkommen till Stockholm" sign that greeted me at Arlanda Airport](../../../../public/images/sweden-valkommen.jpeg)
 
-## Whoa, a foreign country! And it's cool!
+## Whoa, a Foreign Country! And It's So Cool Out!
 
-The first thing I noticed when I landed was: it's cool! A complete reversal from the muggy heat I'd been living in back in Japan — it felt like being in a room with the air conditioning on at all times. If anything, it might even have been a little chilly.
+The very first thing that hit me stepping outside: it was *cool*! A total contrast from Japan's sticky summer heat—it felt like walking around in a permanently air-conditioned room. Honestly, it might have even been a little chilly.
 
-A KTH student showed me around, and I took the bus to the university. Seriously, the scenery unfolding in front of me looked just like something out of Euro Truck Simulator 2.
+A KTH student met us to show the way, and we hopped on a bus to the university. Looking out the window, the exact Scandinavian highway scenery I'd seen in *Euro Truck Simulator 2* was unfolding right in front of me.
 
-![The view from the bus window on the way from the airport to KTH — it really looked like a scene from a game](../../../../public/images/sweden-first-bus-trip.jpeg)
+![The view from the bus from the airport to KTH—straight out of Euro Truck Simulator 2](../../../../public/images/sweden-first-bus-trip.jpeg)
 
-We made it! The campus is huge! As for all the details around that, I'll leave them to the exchange diary published by the university. [Exchange diary (PDF)](https://www.shibaura-it.ac.jp/assets/2024_KTH4.pdf)
+Made it! The campus is huge! I'll leave most of the campus details to the exchange report my home university published: [Study Abroad Report (PDF, Japanese)](https://www.shibaura-it.ac.jp/assets/2024_KTH4.pdf).
 
-![KTH's campus, with its red-brick buildings covered in ivy](../../../../public/images/sweden-kth.jpeg)
+![KTH's campus, with its iconic ivy-covered red brick buildings](../../../../public/images/sweden-kth.jpeg)
 
-On the daily-life front, I was staying in an Airbnb, sharing a place with a classmate from my university. Looking back, sharing a one-room apartment between two people was quite something. Digging through my photos, I found one of me working with my Meta Quest 3 on an ironing board squeezed into the tiny space in front of the entrance... lol
+On the day-to-day living side, I stayed in an Airbnb, sharing a single studio room with a classmate from my university. Looking back, splitting a studio between two people was pretty wild. Digging through my photos, I even found one of me working in the tiny gap right by the front door, using an ironing board as a desk while wearing a Meta Quest 3... haha.
 
-I do remember we had to divide up the living space and swap it around periodically, and there were little adjustments needed to make life work. Still, since I was living with a friend whose rhythm matched mine, it honestly wasn't that big a deal in practice.
+We had to get a little creative—dividing up our living areas and swapping sides regularly—but since our daily rhythms matched really well, it actually didn't bother me much at all.
 
-![Me working on my Meta Quest 3 on an ironing board squeezed into the tiny gap in front of the entrance](../../../../public/images/sweden-narrow-space-mq3.jpeg)
+![Working with a Meta Quest 3 on an ironing board squeezed into the hallway by the front door](../../../../public/images/sweden-narrow-space-mq3.jpeg)
 
-And then at the supermarket, I wanted to buy some milk, but I had no idea what anything was... So I bought something called filmjölk, only to find mild yogurt inside. I was surprised! I should have been buying standardmjölk or mellanmjölk.
+Another classic moment: I went to the supermarket just wanting to buy milk, had no idea what any of the Swedish labels meant, and grabbed something called *filmjölk*. Imagine my surprise when I poured it and got mild, drinkable yogurt instead. Turns out what I actually needed was *standardmjölk* or *mellanmjölk*.
 
-![The dairy section at the supermarket (red is standardmjölk, green is mellanmjölk)](../../../../public/images/sweden-milk-not-filmjolk.jpeg)
+![The dairy aisle at the supermarket (red cartons are standardmjölk, green are mellanmjölk)](../../../../public/images/sweden-milk-not-filmjolk.jpeg)
 
-## Lots of discussion and group work in class
+## Classes Packed with Discussions and Group Work
 
-The English-taught courses were only available at master's level, and at the time I wanted to study UI/UX and HCI on my exchange, so I took courses in those areas. The UI/UX course was all about discussion. You form teams and everyone debates together, that's basically the vibe. (I'll add photos if I dig them up later.)
+Since the only courses taught in English were at the master's level—and I went in wanting to focus on UI/UX and HCI—that's the track I signed up for. The UI/UX classes were heavy on discussion: form a team, talk everything through together, repeat. (I'll add photos once I dig them up.)
 
-The HCI-related one I took was Advanced Graphics and Interaction. It was a course where you make games and pieces with a focus on graphics and interaction yourself, then exhibit them to visitors and get feedback at four exhibitions held during the semester. That one was pretty tough.
+On the HCI side, I took *Advanced Graphics and Interaction*. The premise was simple and intense: build your own graphics- and interaction-heavy games or interactive works, demo them to real visitors at four exhibitions over the semester, and iterate on their feedback. It was a lot of work.
 
-During the semester I formed an international team and made two pieces. One was a game called [BlackHoleBoogie](../../projects/blackhole-boogie), about stopping a black hole from growing bigger.
+Working in multinational teams, we built two projects over the semester. The first was [BlackHoleBoogie](../../projects/blackhole-boogie), a game about stopping a black hole from growing larger.
 
-I was so happy that so many people played it. Especially the little kids. Kids give such honest feedback, so seeing them playing it so carelessly and joyfully was genuinely a delight.
+Seeing all kinds of people try it out made me so happy—especially little kids. Kids give the most honest feedback, so watching them jump in and play with pure excitement was genuinely unforgettable.
 
-![People playing BlackHoleBoogie at the exhibition](../../../../public/images/sweden-children-play-blackholeboogie.png)
+![A young visitor playing BlackHoleBoogie at the exhibition](../../../../public/images/sweden-children-play-blackholeboogie.png)
 
-And the other was [RatHuntBoogie](../../projects/rat-hunt-boogie), a game where you become a cat and go wild around the room.
+The second was [RatHuntBoogie](../../projects/rat-hunt-boogie), a game where you play as a cat tearing through a room.
 
-![A teacher playing the game at Open House](../../../../public/images/rat-hunt-boogie.png)
+![A professor trying out our game at the Open House](../../../../public/images/rat-hunt-boogie.png)
 
-Collaborating in English was a first for me too, and I struggled a lot at first, but over the six months I feel like I picked up the ability to somehow facilitate things in English, and a kind of "I can somehow sense the vibe of English" skill.
+Collaborating in English was also a first for me, and I definitely stumbled at the beginning. Still, over those six months I feel like I picked up a knack for facilitating discussions in English—and a kind of intuition for reading the room and catching the flow of conversations.
 
-I also took Swedish, but I really struggled with that one...
+I also took a Swedish language course, though that one gave me a much harder time...
 
-## Homesick for Japanese food, hunting down Japanese ingredients
+## Missing Japanese Food and Hunting Down Ingredients
 
-At first, I was enjoying the completely different food scene from Japan — cinnamon rolls, meatballs, pasta, that kind of thing — without really thinking much of it.
+At first, cinnamon buns, meatballs, pasta—everything about the food was completely different from Japan, so I was just having fun with it.
 
-![A proper cinnamon roll (kanelbulle)](../../../../public/images/sweden-first-kanelbulle.jpeg)
+![An authentic Swedish cinnamon bun (kanelbulle)](../../../../public/images/sweden-first-kanelbulle.jpeg)
 
-But about three months into the exchange, in the second half, I started craving Japanese food, so I went hunting around local supermarkets that stocked Japanese food and for seasonings said online to taste close to Japanese ones, and I made things like nikujaga (ground beef and potatoes) with my roommate. I also went to Japanese restaurants in Stockholm. The Japanese food localized for Sweden was interesting. (I'll add photos here too if I dig any up later.)
+About three months in, though, I started really missing Japanese food. My roommate and I tracked down local Asian groceries and seasonings people online swore tasted close to home, and cooked dishes like *nikujaga* together. We also checked out Japanese restaurants around Stockholm—seeing how Japanese food gets localized for Sweden was surprisingly fun. (I'll add photos for this too once I dig them out.)
 
 https://x.com/shogo0x2e/status/1859673573469847859
 
-## Yorushika pilgrimage — pure bliss
+## Yorushika Pilgrimage — Pure Bliss
 
-I'm a fan of Yorushika, so I went to the places that had been used as album cover art.
+I'm a big Yorushika fan, so I made the trip to the spots featured on their album covers.
 
-![The cobblestones of Gamla stan — the sacred spot for "Dakara Boku wa Ongaku wo Yameta"](../../../../public/images/sweden-gamlastan-yorushika.jpeg)
+![Cobblestone alley in Gamla stan—the pilgrimage spot from "That's Why I Gave Up on Music"](../../../../public/images/sweden-gamlastan-yorushika.jpeg)
 
-![Visby on Gotland Island — the bench that appears on the cover of "Elma"](../../../../public/images/sweden-visby-yorushika.JPG)
+![The bench in Visby, Gotland—from the cover of "Elma"](../../../../public/images/sweden-visby-yorushika.JPG)
 
-Honestly, it felt like I'd already achieved a goal of my life.
+Honestly, it kind of felt like I'd just checked off a life goal.
 
 ## Avicii 😭
 
-There was also a memorial for Avicii, who I was a huge fan of back in junior high school, so I went there too. I'd have loved to have heard him live... 😭
+There's also an Avicii museum in Stockholm, and since I was a huge fan back in junior high, I had to go. I really wish I could have seen him live... 😭
 
-![A souvenir from Avicii Experience — a black cap with the logo embroidered on it](../../../../public/images/sweden-avicii-cap.jpeg)
+![A keepsake from the Avicii Experience: a black cap with his embroidered logo](../../../../public/images/sweden-avicii-cap.jpeg)
 
-## After coming home
+## Looking Back After Coming Home
 
-Looking back now, the thing I'm most glad about is that I picked up the attitude that actively speaking up in class is just normal, surrounded by international students. It's not just in class — I'm now actively jumping into conferences too, and things that used to feel like barriers, like the language barrier or my lack of confidence, seem to have been cleared all at once in six months. Learning how to arrange flights and accommodation myself, and pay for them through things like Airbnb and Booking.com, was a big deal too.
+More than anything, looking back now, I'm really glad I picked up the habit of active participation in class—being surrounded by international students where speaking up is simply the default rubbed off on me. It hasn't just helped in lectures; I find myself actively engaging with people at academic conferences too. The language barrier and lack of confidence I used to feel like big hurdles seemed to dissolve all at once over those six months. Learning how to handle all the logistics myself—booking flights, sorting out Airbnb and Booking.com stays, and dealing with international payments—was also a bigger takeaway than I expected.
 
-I also feel like there's a lot more I could write, so I'd like to write it up more carefully over the New Year break. That's the digest version done for now. Sorry for the rough writing — thanks so much for reading this far.
+Writing this made me realize there's still so much more I want to share, so I'm planning to take some time over the New Year holidays to write a more detailed follow-up. That wraps up the digest version—thanks for reading all the way to the end!
