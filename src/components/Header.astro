@@ -1,6 +1,6 @@
 ---
 interface Props {
-  current?: "about" | "work" | "cv" | "contact";
+  current?: "about" | "work" | "blog" | "cv" | "contact";
   locale?: "en" | "ja";
   pathname?: string;
 }
@@ -10,6 +10,7 @@ const prefix = locale === "ja" ? "/ja" : "";
 const items = [
   { id: "about", en: "About", ja: "About", path: "/" },
   { id: "work", en: "Work", ja: "Work", path: "/work/" },
+  { id: "blog", en: "Blog", ja: "Blog", path: "/blog/" },
   { id: "cv", en: "CV", ja: "CV", path: "/cv/" },
   { id: "contact", en: "Contact", ja: "Contact", path: "/contact/" },
 ] as const;

@@ -6,7 +6,8 @@ import "../styles/global.css";
 interface Props {
   title?: string;
   description?: string;
-  current?: "about" | "work" | "cv" | "contact";
+  current?: "about" | "work" | "blog" | "cv" | "contact";
+  ogImage?: string;
   bodyClass?: string;
   compactFooter?: boolean;
   locale?: "en" | "ja";
@@ -20,6 +21,7 @@ const {
   bodyClass,
   compactFooter = false,
   locale = "en",
+  ogImage: ogImageProp = "/og-image.png",
   structuredData,
 } = Astro.props;
 
@@ -30,7 +32,7 @@ const structuredDataItems = structuredData === undefined
     : [structuredData];
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const ogImage = new URL("/og-image.png", Astro.site);
+const ogImage = new URL(ogImageProp, Astro.site);
 const englishPath = locale === "ja"
   ? Astro.url.pathname.replace(/^\/ja(?=\/|$)/, "") || "/"
   : Astro.url.pathname;

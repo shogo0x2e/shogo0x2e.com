@@ -1,0 +1,26 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+const locale = "en" as const;
+const posts = (await getCollection("blog", ({ data }) => !data.draft && data.locale === locale)).sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
+---
+<BaseLayout locale={locale} title="Blog — shogo0x2e" description="Notes on technology and research." current="blog">
+  <main class="archive shell" id="main">
+    <header class="page-intro"><h1>Blog</h1><p>Notes and measurements on technology and research.</p></header>
+    {posts.length ? (
+      <ul class="writing-archive">
+        {posts.map((post) => (
+          <li>
+            <time datetime={post.data.publishedAt.toISOString()}>{post.data.publishedAt.toISOString().slice(0, 10)}</time>
+            <span class="writing-type">{post.data.tags[0] ?? "Blog"}</span>
+            <div>
+              <h2><a href={`/blog/${post.data.slug}/`}>{post.data.title}</a></h2>
+              <p>{post.data.description}</p>
+              {post.data.tags.length > 0 && (<p class="blog-tags">{post.data.tags.map((tag) => (<a href={`/blog/tags/${encodeURIComponent(tag)}/`}>{tag}</a>))}</p>)}
+            </div>
+          </li>
+        ))}
+      </ul>
+    ) : (<p class="empty-state">No published articles yet.</p>)}
+  </main>
+</BaseLayout>
