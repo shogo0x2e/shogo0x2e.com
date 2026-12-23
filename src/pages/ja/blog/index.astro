@@ -4,7 +4,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 const locale = "ja" as const;
 const posts = (await getCollection("blog", ({ data }) => !data.draft && data.locale === locale)).sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf());
 ---
-<BaseLayout locale={locale} title="Blog — shogo0x2e" description="技術と研究のブログ．" current="blog" ogImage="/og/blog/ja/index.png">
+<BaseLayout locale={locale} title="Blog — shogo0x2e" description="技術と研究のブログ．" current="blog">
   <main class="archive shell" id="main">
     <header class="page-intro"><h1>Blog</h1><p>技術や研究に関するメモと実測結果．</p></header>
     {posts.length ? (

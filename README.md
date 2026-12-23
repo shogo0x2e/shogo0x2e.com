@@ -67,9 +67,10 @@ Add a post by creating an `en.md`/`ja.md` pair under
 `src/content/blog/<slug>/` with frontmatter `slug`, `locale`, `title`,
 `description`, `publishedAt`, `tags`, and optionally `updatedAt`, `heroImage`,
 `ogImage`, and `draft`. Pages, tag archives, RSS (`/rss.xml`, `/ja/rss.xml`),
-and D2-style OGP images (`/og/blog/<locale>/<slug>.png`, generated at build
-time from local OFL fonts in `src/assets/ogp-fonts/` — no network fetches) are
-generated automatically. Push to `production` to deploy via Cloudflare Pages.
+and D2-style OGP images for individual posts only (`/og/blog/<locale>/<slug>.png`,
+generated at build time from local OFL fonts in `src/assets/ogp-fonts/` — no
+network fetches) are generated automatically. Blog index and tag pages use the
+site default `/og-image.png`. Push to `production` to deploy via Cloudflare Pages.
 Draft posts (`draft: true`) are excluded from pages, RSS, and OGP routes.
 
 English is served from `/`; Japanese is served from `/ja/`. Each translated

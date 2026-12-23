@@ -144,5 +144,3 @@ export async function renderBlogOgpPng({ title, locale }: { title: string; local
   const fgPng = new Resvg(fgSvg, { fitTo: { mode: "width", value: 1200 } }).render().asPng();
   return sharp(bgPng).composite([{ input: fgPng, top: 0, left: 0 }]).png().toBuffer();
 }
-
-export const BLOG_INDEX_TITLES = { en: "Blog", ja: "Blog" } as const;
