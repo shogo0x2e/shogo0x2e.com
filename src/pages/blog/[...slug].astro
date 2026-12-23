@@ -22,5 +22,13 @@ const ogImage = post.data.ogImage ?? post.data.heroImage ?? `/og/blog/en/${post.
     <article class="prose blog-prose"><Content /></article>
     <BlogLikeButton slug={post.data.slug} locale="en" />
     <p class="blog-footer-nav"><a class="back-link" href="/blog/">← Blog</a></p>
+    <script is:inline>
+      if (document.querySelector(".blog-x-embed blockquote.twitter-tweet") && !document.querySelector('script[src="https://platform.twitter.com/widgets.js"]')) {
+        const script = document.createElement("script");
+        script.src = "https://platform.twitter.com/widgets.js";
+        script.async = true;
+        document.body.appendChild(script);
+      }
+    </script>
   </main>
 </BaseLayout>
