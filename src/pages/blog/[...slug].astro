@@ -19,5 +19,13 @@ const ogImage = post.data.ogImage ?? post.data.heroImage ?? `/og/blog/en/${post.
       {post.data.tags.length > 0 && (<p class="blog-tags">{post.data.tags.map((tag) => (<a href={`/blog/tags/${encodeURIComponent(tag)}/`}>{tag}</a>))}</p>)}
     </header>
     <article class="prose blog-prose"><Content /></article>
+    <script is:inline>
+      if (document.querySelector(".blog-x-embed blockquote.twitter-tweet") && !document.querySelector('script[src="https://platform.twitter.com/widgets.js"]')) {
+        const script = document.createElement("script");
+        script.src = "https://platform.twitter.com/widgets.js";
+        script.async = true;
+        document.body.appendChild(script);
+      }
+    </script>
   </main>
 </BaseLayout>
