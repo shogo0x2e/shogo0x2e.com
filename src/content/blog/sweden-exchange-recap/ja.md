@@ -1,5 +1,5 @@
 ---
-slug: sweden-exchange-reflection
+slug: sweden-exchange-recap
 locale: ja
 title: スウェーデン留学を振り返る (ダイジェスト)
 description: 書いてみたけど，1ページじゃ収まりきらないので，別途書きます．

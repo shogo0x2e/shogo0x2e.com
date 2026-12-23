@@ -1,7 +1,7 @@
 ---
-slug: sweden-exchange-reflection
+slug: sweden-exchange-recap
 locale: en
-title: Looking Back on My Exchange in Sweden (Digest)
+title: Looking Back on My Exchange in Sweden (Recap)
 description: I started writing and realized it wouldn't fit on one page, so I'll save the full deep dive for separate posts.
 publishedAt: 2026-12-23
 tags: [Sweden, Study Abroad]
@@ -99,4 +99,4 @@ There's also an Avicii museum in Stockholm, and since I was a huge fan back in j
 
 More than anything, looking back now, I'm really glad I picked up the habit of active participation in class—being surrounded by international students where speaking up is simply the default rubbed off on me. It hasn't just helped in lectures; I find myself actively engaging with people at academic conferences too. The language barrier and lack of confidence I used to feel like big hurdles seemed to dissolve all at once over those six months. Learning how to handle all the logistics myself—booking flights, sorting out Airbnb and Booking.com stays, and dealing with international payments—was also a bigger takeaway than I expected.
 
-Writing this made me realize there's still so much more I want to share, so I'm planning to take some time over the New Year holidays to write a more detailed follow-up. That wraps up the digest version—thanks for reading all the way to the end!
+Writing this made me realize there's still so much more I want to share, so I'm planning to take some time over the New Year holidays to write a more detailed follow-up. That wraps up this quick recap—thanks for reading all the way to the end!
