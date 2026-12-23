@@ -14,6 +14,7 @@
   --shell: min(92vw, 1380px);
   --header-height: 58px;
   --font-sans: Inter, "Noto Sans JP", "Helvetica Neue", Arial, sans-serif;
+  --font-serif: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
   --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
@@ -1263,6 +1264,25 @@ button:focus-visible {
 .article-page > .prose {
   margin: clamp(38px, 5vw, 70px) auto 0;
 }
+
+/* Blog */
+.blog-dates { color: var(--muted); font-family: var(--font-mono); font-size: 0.76rem; }
+.blog-tags { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 12px 0 0; padding: 0; font-family: var(--font-mono); font-size: 0.76rem; }
+.blog-tags a { color: var(--ocean-700); }
+html[lang="ja"] .blog-prose {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 2.0;
+}
+.blog-prose h1, .blog-prose h2, .blog-prose h3, .blog-prose h4 { font-family: var(--font-sans); }
+.blog-prose pre { overflow-x: auto; padding: 16px 18px; border: 1px solid var(--line); background: #0d1117; color: #e6edf3; font-family: var(--font-mono); font-size: 0.85rem; line-height: 1.6; }
+.blog-prose code { font-family: var(--font-mono); }
+.blog-prose :not(pre) > code { padding: 0.1em 0.3em; border: 1px solid var(--line); background: #f0f3f6; font-size: 0.88em; }
+.blog-prose table { width: 100%; border-collapse: collapse; margin: 1.5em 0; font-size: 0.92em; }
+.blog-prose th, .blog-prose td { padding: 8px 12px; border: 1px solid var(--line); text-align: left; }
+.blog-prose blockquote { margin: 1.5em 0; padding-left: 1em; border-left: 3px solid var(--signal-500); color: var(--muted); }
+.blog-prose img { border: 1px solid var(--line); }
+.blog-prose ul, .blog-prose ol { line-height: inherit; }
 
 @media (max-width: 1120px) {
   .hero {

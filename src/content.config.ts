@@ -48,4 +48,24 @@ const writing = defineCollection({
   }),
 });
 
-export const collections = { projects, writing };
+const blog = defineCollection({
+  loader: glob({
+    pattern: "**/*.md",
+    base: "./src/content/blog",
+    generateId: ({ data }) => `${data.slug}-${data.locale}`,
+  }),
+  schema: z.object({
+    slug: z.string().regex(/^[a-z0-9-]+$/),
+    locale: z.enum(["en", "ja"]),
+    title: z.string(),
+    description: z.string(),
+    publishedAt: z.coerce.date(),
+    updatedAt: z.coerce.date().optional(),
+    tags: z.array(z.string()).default([]),
+    heroImage: z.string().optional(),
+    ogImage: z.string().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { projects, writing, blog };

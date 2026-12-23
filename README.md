@@ -56,7 +56,21 @@ with `srcset`/`sizes`; the originals remain the fallback and are never replaced.
 
 - Projects: `src/content/projects/<slug>/en.md` and `ja.md`
 - Writing: `src/content/writing/<slug>/en.md` and `ja.md`
+- Blog: `src/content/blog/<slug>/en.md` and `ja.md` (both locales required for
+  every published post; `publishedAt` must match across the pair and is checked
+  by `npm run validate:blog`, which runs in `prebuild`)
 - Collection schemas: `src/content.config.ts`
+
+## Blog
+
+Add a post by creating an `en.md`/`ja.md` pair under
+`src/content/blog/<slug>/` with frontmatter `slug`, `locale`, `title`,
+`description`, `publishedAt`, `tags`, and optionally `updatedAt`, `heroImage`,
+`ogImage`, and `draft`. Pages, tag archives, RSS (`/rss.xml`, `/ja/rss.xml`),
+and D2-style OGP images (`/og/blog/<locale>/<slug>.png`, generated at build
+time from local OFL fonts in `src/assets/ogp-fonts/` — no network fetches) are
+generated automatically. Push to `production` to deploy via Cloudflare Pages.
+Draft posts (`draft: true`) are excluded from pages, RSS, and OGP routes.
 
 English is served from `/`; Japanese is served from `/ja/`. Each translated
 Markdown pair shares the same `slug`, dates, tags, images, and external links.

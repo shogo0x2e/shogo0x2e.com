@@ -1,0 +1,19 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+export async function getStaticPaths() {
+  const posts = await getCollection("blog", ({ data }) => !data.draft && data.locale === "ja");
+  const tags = [...new Set(posts.flatMap((p) => p.data.tags))].sort();
+  return tags.map((tag) => ({ params: { tag }, props: { tag, posts: posts.filter((p) => p.data.tags.includes(tag)).sort((a, b) => b.data.publishedAt.valueOf() - a.data.publishedAt.valueOf()) } }));
+}
+const { tag, posts } = Astro.props;
+---
+<BaseLayout locale="ja" title={`Tag: ${tag} — shogo0x2e`} description={`Blog posts tagged ${tag}.`} current="blog">
+  <main class="archive shell" id="main">
+    <a class="back-link" href="/ja/blog/">← Blog</a>
+    <header class="page-intro"><h1>{tag}</h1></header>
+    {posts.length ? (
+      <ul class="writing-archive">{posts.map((post) => (<li><time datetime={post.data.publishedAt.toISOString()}>{post.data.publishedAt.toISOString().slice(0, 10)}</time><span class="writing-type">{post.data.tags[0] ?? "Blog"}</span><div><h2><a href={`/ja/blog/${post.data.slug}/`}>{post.data.title}</a></h2><p>{post.data.description}</p></div></li>))}</ul>
+    ) : (<p class="empty-state">このタグの記事はまだありません．</p>)}
+  </main>
+</BaseLayout>

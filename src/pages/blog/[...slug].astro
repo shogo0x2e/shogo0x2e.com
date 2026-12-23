@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+export async function getStaticPaths() {
+  const posts = await getCollection("blog", ({ data }) => !data.draft && data.locale === "en");
+  return posts.map((post) => ({ params: { slug: post.data.slug }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const ogImage = post.data.ogImage ?? post.data.heroImage ?? `/og/blog/en/${post.data.slug}.png`;
+---
+<BaseLayout locale="en" title={`${post.data.title} — shogo0x2e`} description={post.data.description} current="blog" ogImage={ogImage}>
+  <main class="article-page shell" id="main">
+    <a class="back-link" href="/blog/">← Blog</a>
+    <header class="detail-header">
+      <p class="eyebrow">{post.data.publishedAt.toISOString().slice(0, 10)} · {post.data.tags[0] ?? "Blog"}</p>
+      <h1>{post.data.title}</h1><p>{post.data.description}</p>
+      <p class="blog-dates"><time datetime={post.data.publishedAt.toISOString()}>Published: {post.data.publishedAt.toISOString().slice(0, 10)}</time>{post.data.updatedAt && (<time datetime={post.data.updatedAt.toISOString()}> · Updated: {post.data.updatedAt.toISOString().slice(0, 10)}</time>)}</p>
+      {post.data.tags.length > 0 && (<p class="blog-tags">{post.data.tags.map((tag) => (<a href={`/blog/tags/${encodeURIComponent(tag)}/`}>{tag}</a>))}</p>)}
+    </header>
+    <article class="prose blog-prose"><Content /></article>
+  </main>
+</BaseLayout>
